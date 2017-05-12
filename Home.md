@@ -1,4 +1,3 @@
-Welcome to the Ultrasonix wiki!
 Overview
 The Bytes Type
 The Bytearray Type
